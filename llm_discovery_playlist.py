@@ -426,7 +426,7 @@ if __name__ == "__main__":
     NUM_SUGGESTIONS = 40
     MODEL = "gemini-3-flash-preview"
     PLAYLIST_NAME = "Gemini Weekly"
-    DRY_RUN = False
+    DRY_RUN = True
     # Rough $/1M tokens for this model — adjust from https://ai.google.dev/gemini-api/docs/pricing
     GEMINI_USD_PER_M_INPUT = 0.50
     GEMINI_USD_PER_M_OUTPUT = 3.00
